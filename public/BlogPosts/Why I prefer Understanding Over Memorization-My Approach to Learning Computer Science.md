@@ -1,3 +1,5 @@
+# Why I prefer Understanding Over Memorization-My Approach to Learning Computer Science
+
 I have always believed that understanding something is far more valuable than memorizing it. Whether it is programming, mathematics, or any other subject, I prefer exploring the underlying concepts, connecting ideas, and finding my own ways to solve problems. I have never been particularly good at memorization, but over time, this approach has helped me develop strong problem-solving skills. Sometimes, it costs me marks, especially during examinations, but I would rather understand how something works than simply remember how to reproduce it.
 
 ![Abstract image representing creativity and exploration](https://miro.medium.com/v2/resize:fit:875/0*4g0IXvYAr0ocWHJZ)
