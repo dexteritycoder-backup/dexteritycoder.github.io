@@ -106,5 +106,17 @@
     "views": 130,
     "comments": 0,
     "likes": 45
+  },
+  {
+    "id": "Why I prefer Understanding Over Memorization-My Approach to Learning Computer Science",
+    "title": "Why I prefer Understanding Over Memorization-My Approach to Learning Computer Science",
+    "description": "I have always believed that understanding something is far more valuable than memorizing it. Whether it is programming, mathematics, or any other subject, I prefer exploring the underlying concepts, connecting ideas, and finding my own ways to solve problems. I have never been particularly good at memorization, but over time, this approach has helped me develop strong problem-solving skills. Sometimes, it costs me marks, especially during examinations, but I would rather understand how something works than simply remember how to reproduce it.",
+    "image": "https://miro.medium.com/v2/resize:fit:875/0*4g0IXvYAr0ocWHJZ",
+    "author": "Abhinav Singh",
+    "date": "Dec 28, 2026",
+    "readTime": "4 min read",
+    "views": 93,
+    "comments": 0,
+    "likes": 34
   }
 ]
